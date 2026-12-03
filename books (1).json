@@ -1,0 +1,93 @@
+{
+  "author": "Samrat Jindal",
+  "books": [
+    {
+      "id": "architect-vol-1",
+      "title": "The Architect of Destiny",
+      "subtitle": "Volume I — The Foundation",
+      "series": "The Architect of Destiny",
+      "status": "Catalogue entry",
+      "description": "The beginning of a journey into discipline, identity, ambition and the foundations of personal transformation."
+    },
+    {
+      "id": "architect-vol-2",
+      "title": "The Architect of Destiny",
+      "subtitle": "Volume II — The Mind",
+      "series": "The Architect of Destiny",
+      "status": "Complete",
+      "description": "A study of thought, mindset and the mental foundations behind purposeful achievement."
+    },
+    {
+      "id": "architect-vol-3",
+      "title": "The Architect of Destiny",
+      "subtitle": "Volume III — The Ascent",
+      "series": "The Architect of Destiny",
+      "status": "In progress",
+      "description": "The next stage of the journey: growth, resilience, action and rising beyond limitations."
+    },
+    {
+      "id": "architect-vol-4",
+      "title": "The Architect of Destiny",
+      "subtitle": "Volume IV — The Legacy",
+      "series": "The Architect of Destiny",
+      "status": "In progress",
+      "description": "A volume about lasting impact, responsibility and the legacy a person builds."
+    },
+    {
+      "id": "beyond-visible-1",
+      "title": "Beyond the Visible",
+      "subtitle": "Volume I — The Hidden Reality",
+      "series": "Beyond the Visible",
+      "status": "Planned",
+      "description": "An exploration of questions and ideas that reach beyond everyday appearances."
+    },
+    {
+      "id": "beyond-visible-2",
+      "title": "Beyond the Visible",
+      "subtitle": "Volume II — The Unknown Universe",
+      "series": "Beyond the Visible",
+      "status": "Planned",
+      "description": "A continuation into the unknown, the universe and humanity's unanswered questions."
+    },
+    {
+      "id": "human-nature-1",
+      "title": "Human Nature",
+      "subtitle": "Volume I — The Psychology of Human Nature",
+      "series": "Human Nature",
+      "status": "Planned",
+      "description": "An introduction to understanding human behaviour, motives, emotions and social patterns."
+    },
+    {
+      "id": "human-nature-2",
+      "title": "Human Nature",
+      "subtitle": "Volume II — The Art of Manipulation & Strategy",
+      "series": "Human Nature",
+      "status": "Planned",
+      "description": "A study of influence, persuasion, strategic thinking and recognising manipulative behaviour."
+    },
+    {
+      "id": "human-nature-3",
+      "title": "Human Nature",
+      "subtitle": "Volume III — The Mastery of Power",
+      "series": "Human Nature",
+      "status": "Planned",
+      "description": "Explores power, leadership, self-control and responsible influence."
+    },
+    {
+      "id": "understanding-human-nature",
+      "title": "The Art of Understanding Human Nature",
+      "subtitle": "A Standalone Book",
+      "series": "Standalone",
+      "status": "In progress",
+      "description": "A complete, standalone work combining psychology, wisdom and self-mastery."
+    },
+    {
+      "id": "chakra-theory",
+      "title": "The Chakra Theory",
+      "subtitle": "The Science of Energy",
+      "series": "Research Project",
+      "status": "Research project",
+      "description": "A research-led exploration of chakra concepts, vibration and related scientific hypotheses. Hypotheses are distinguished from established evidence."
+    }
+  ]
+}
